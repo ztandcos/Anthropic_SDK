@@ -42,4 +42,5 @@ def create_client() -> Anthropic:
     return Anthropic(
         api_key=require_env("ANTHROPIC_API_KEY"),
         base_url=require_env("ANTHROPIC_BASE_URL"),
+        timeout=30.0,
     )
